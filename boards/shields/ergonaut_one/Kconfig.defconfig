@@ -6,17 +6,17 @@ config ZMK_KEYBOARD_NAME
 config ZMK_SPLIT_ROLE_CENTRAL
     default y
 
+config ZMK_BLE
+    default y
+
+config ZMK_USB
+    default y
+
 endif
 
 if SHIELD_ERGONAUT_ONE_LEFT || SHIELD_ERGONAUT_ONE_RIGHT
 
 config ZMK_SPLIT
-    default y
-
-config ZMK_BLE
-    default y
-
-config ZMK_USB
     default y
 
 endif
